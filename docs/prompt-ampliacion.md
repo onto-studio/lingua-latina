@@ -4,7 +4,7 @@
 
 ---
 
-Trabajas en **Lingua Latina**, el juego web de latín de esta carpeta (repo `ontoterrorist/lingua-latina`, publicado en GitHub Pages desde `main`). No tiene build: se editan a mano `index.html`, `style.css` y `app.js`. El objetivo es convertirlo en un acompañante serio de *Lingua Latina per se illustrata. Pars I: Familia Romana* (Ørberg), capítulo a capítulo.
+Trabajas en **Lingua Latina**, el juego web de latín de esta carpeta (repo `onto-studio/lingua-latina`, publicado en GitHub Pages desde `main`). No tiene build: se editan a mano `index.html`, `style.css` y `app.js`. El objetivo es convertirlo en un acompañante serio de *Lingua Latina per se illustrata. Pars I: Familia Romana* (Ørberg), capítulo a capítulo.
 
 ## Cómo está hoy (léelo en el código antes de tocar nada)
 

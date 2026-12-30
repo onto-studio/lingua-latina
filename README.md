@@ -4,7 +4,7 @@ Un pequeño juego de aprendizaje de latín inspirado en la progresión temática
 
 ## Jugar
 
-Online en [GitHub Pages](https://ontoterrorist.github.io/lingua-latina/).
+Online en [GitHub Pages](https://onto-studio.github.io/lingua-latina/).
 
 Las lecciones y las cartas funcionan en un navegador moderno sin instalación. El progreso se guarda en el almacenamiento local del navegador.
 
@@ -43,7 +43,7 @@ node tools/test_ejercicios.js   # todo el banco contra el motor: formas, etiquet
 
 ## Estilo y tipografías
 
-La interfaz comparte el estilo de [Ruso Advance](https://ontoterrorist.github.io/ruso/): fondo violeta, tarjetas color crema, acento amarillo y César como guía en el lateral. Usa las fuentes PT Sans y Unbounded (licencia SIL OFL), incluidas en `fonts/` con subconjuntos latino y latino extendido para las vocales largas (ā, ē, ī, ō, ū).
+La interfaz comparte el estilo de [Ruso Advance](https://onto-studio.github.io/ruso/): fondo violeta, tarjetas color crema, acento amarillo y César como guía en el lateral. Usa las fuentes PT Sans y Unbounded (licencia SIL OFL), incluidas en `fonts/` con subconjuntos latino y latino extendido para las vocales largas (ā, ē, ī, ō, ū).
 
 ## Voz
 
